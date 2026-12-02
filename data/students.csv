@@ -1,0 +1,201 @@
+StudentID,Name,Department,Semester,Marks
+1001,Priya Sharma,Mechanical,4,72.1
+1002,Divya Verma,Electrical,7,92.2
+1003,Ananya Sharma,Computer Science,4,70.2
+1004,Divya Singh,Electrical,7,88.2
+1005,Kavya Mehta,Electrical,5,68.6
+1006,Sneha Nair,Mechanical,5,66.4
+1007,Vikram Singh,Mechanical,2,73.6
+1008,Isha Kumar,Mechanical,1,71.7
+1009,Siddharth Joshi,Computer Science,7,79.0
+1010,Riya Reddy,Electrical,4,73.9
+1011,Rohan Sharma,Electronics,5,97.4
+1012,Priya Nair,Mechanical,8,65.3
+1013,Isha Gupta,Mechanical,6,71.0
+1014,Rohan Kumar,Electronics,4,79.4
+1015,Sneha Mehta,Civil,5,89.4
+1016,Aditya Sharma,Electronics,1,66.6
+1017,Aditya Nair,Mechanical,2,76.7
+1018,Aditya Singh,Civil,7,100
+1019,Siddharth Gupta,Mechanical,3,68.4
+1020,Rahul Kumar,Civil,7,87.3
+1021,Isha Singh,Electronics,8,71.9
+1022,Priya Gupta,Electronics,7,70.5
+1023,Riya Verma,Civil,7,54.1
+1024,Rahul Joshi,Computer Science,2,58.4
+1025,Divya Patel,Mechanical,2,65.6
+1026,Aarav Patel,Electrical,3,76.5
+1027,Manish Verma,Mechanical,4,82.6
+1028,Divya Joshi,Computer Science,6,88.8
+1029,Pooja Sharma,Computer Science,6,88.5
+1030,Neha Singh,Computer Science,4,48.5
+1031,Harsh Verma,Computer Science,8,84.7
+1032,Divya Gupta,Electronics,8,30.1
+1033,Riya Nair,Electronics,4,64.5
+1034,Isha Mehta,Electrical,8,53.3
+1035,Priya Singh,Electronics,2,57.5
+1036,Kavya Kumar,Electronics,1,85.0
+1037,Kavya Verma,Computer Science,6,78.0
+1038,Pooja Singh,Electrical,3,72.8
+1039,Harsh Kumar,Civil,4,73.9
+1040,Arjun Verma,Computer Science,7,41.4
+1041,Isha Nair,Civil,8,71.3
+1042,Karan Reddy,Computer Science,4,64.2
+1043,Arjun Singh,Electrical,8,74.1
+1044,Siddharth Singh,Computer Science,8,75.4
+1045,Ananya Joshi,Computer Science,2,94.1
+1046,Pooja Mehta,Electronics,7,55.0
+1047,Ananya Gupta,Civil,1,79.7
+1048,Siddharth Patel,Civil,8,66.9
+1049,Ananya Kumar,Electrical,1,67.9
+1050,Harsh Mehta,Electrical,3,62.9
+1051,Rohan Gupta,Computer Science,2,63.0
+1052,Priya Kumar,Electronics,1,58.2
+1053,Meera Kumar,Electrical,6,77.3
+1054,Rahul Nair,Electronics,5,64.0
+1055,Siddharth Reddy,Computer Science,1,30
+1056,Priya Verma,Electrical,4,82.0
+1057,Manish Patel,Electronics,6,90.6
+1058,Isha Patel,Electronics,8,47.0
+1059,Riya Joshi,Computer Science,5,74.4
+1060,Vikram Patel,Computer Science,2,65.1
+1061,Rahul Patel,Electrical,4,66.0
+1062,Pooja Patel,Computer Science,2,58.1
+1063,Meera Patel,Computer Science,1,64.0
+1064,Rahul Gupta,Civil,7,74.9
+1065,Divya Sharma,Computer Science,2,89.6
+1066,Vikram Joshi,Computer Science,6,60.2
+1067,Harsh Joshi,Electronics,7,77.0
+1068,Ananya Reddy,Electronics,4,77.2
+1069,Priya Reddy,Electrical,7,92.6
+1070,Kavya Gupta,Electronics,7,63.9
+1071,Aarav Gupta,Mechanical,7,77.7
+1072,Kavya Patel,Electronics,2,39.6
+1073,Karan Sharma,Civil,4,78.5
+1074,Kavya Singh,Computer Science,4,99.9
+1075,Rahul Verma,Mechanical,6,58.4
+1076,Divya Reddy,Computer Science,2,56.2
+1077,Harsh Patel,Computer Science,2,56.7
+1078,Harsh Singh,Mechanical,1,60.1
+1079,Meera Sharma,Electrical,4,64.2
+1080,Aditya Kumar,Mechanical,2,72.3
+1081,Neha Joshi,Mechanical,7,57.3
+1082,Arjun Nair,Civil,3,88.6
+1083,Riya Kumar,Mechanical,7,67.6
+1084,Siddharth Mehta,Civil,4,67.9
+1085,Manish Mehta,Electronics,2,63.3
+1086,Rohan Singh,Mechanical,4,89.7
+1087,Arjun Gupta,Computer Science,1,68.6
+1088,Rohan Mehta,Civil,4,85.0
+1089,Karan Mehta,Civil,4,81.7
+1090,Divya Kumar,Mechanical,8,86.3
+1091,Meera Joshi,Civil,3,67.3
+1092,Rahul Singh,Mechanical,8,51.0
+1093,Siddharth Verma,Mechanical,4,66.2
+1094,Vikram Gupta,Electronics,7,81.0
+1095,Rohan Nair,Civil,6,53.0
+1096,Karan Kumar,Computer Science,7,63.9
+1097,Karan Nair,Electrical,4,56.1
+1098,Karan Gupta,Civil,3,68.9
+1099,Aarav Nair,Electrical,1,81.7
+1100,Ananya Patel,Civil,6,76.0
+1101,Arjun Mehta,Mechanical,6,69.0
+1102,Aarav Joshi,Computer Science,6,53.4
+1103,Aarav Kumar,Electronics,4,83.7
+1104,Neha Verma,Electrical,1,83.9
+1105,Neha Kumar,Civil,7,77.3
+1106,Priya Patel,Electrical,2,64.4
+1107,Harsh Sharma,Mechanical,7,65.0
+1108,Meera Mehta,Computer Science,7,63.2
+1109,Vikram Nair,Electronics,5,42.9
+1110,Rahul Reddy,Electronics,2,45.6
+1111,Rahul Mehta,Electronics,8,47.8
+1112,Pooja Reddy,Electronics,8,58.5
+1113,Arjun Reddy,Mechanical,6,64.3
+1114,Kavya Nair,Civil,4,87.8
+1115,Siddharth Sharma,Computer Science,5,72.1
+1116,Aditya Verma,Electrical,3,90.6
+1117,Riya Patel,Computer Science,4,63.9
+1118,Neha Sharma,Electrical,3,81.6
+1119,Rahul Sharma,Computer Science,5,65.5
+1120,Pooja Verma,Computer Science,5,60.6
+1121,Sneha Sharma,Mechanical,8,72.2
+1122,Priya Joshi,Civil,4,71.6
+1123,Manish Nair,Civil,8,62.1
+1124,Arjun Patel,Computer Science,3,87.1
+1125,Riya Mehta,Mechanical,1,70.7
+1126,Meera Verma,Electrical,4,91.3
+1127,Vikram Verma,Computer Science,3,73.3
+1128,Karan Patel,Electrical,8,48.6
+1129,Riya Sharma,Civil,6,65.3
+1130,Pooja Joshi,Civil,5,65.9
+1131,Sneha Kumar,Civil,8,84.6
+1132,Meera Reddy,Mechanical,2,64.7
+1133,Sneha Reddy,Civil,8,59.4
+1134,Aditya Patel,Mechanical,2,100
+1135,Karan Joshi,Computer Science,8,59.7
+1136,Ananya Singh,Mechanical,3,73.0
+1137,Neha Mehta,Civil,2,88.8
+1138,Vikram Mehta,Mechanical,5,71.8
+1139,Arjun Kumar,Electrical,3,75.9
+1140,Divya Mehta,Mechanical,6,58.9
+1141,Karan Singh,Civil,1,60.9
+1142,Manish Kumar,Mechanical,2,83.4
+1143,Meera Gupta,Computer Science,8,70.3
+1144,Rohan Reddy,Electrical,7,56.5
+1145,Aditya Mehta,Electrical,1,59.9
+1146,Isha Reddy,Civil,3,60.6
+1147,Kavya Joshi,Civil,3,70.9
+1148,Harsh Gupta,Electronics,8,73.3
+1149,Neha Nair,Mechanical,8,73.6
+1150,Neha Patel,Computer Science,7,59.7
+1151,Harsh Reddy,Electronics,2,79.2
+1152,Manish Joshi,Mechanical,3,60.8
+1153,Neha Reddy,Computer Science,8,76.0
+1154,Vikram Sharma,Computer Science,5,66.1
+1155,Isha Joshi,Civil,3,84.5
+1156,Pooja Kumar,Civil,5,53.6
+1157,Isha Verma,Mechanical,6,79.2
+1158,Priya Mehta,Computer Science,4,72.5
+1159,Rohan Joshi,Electronics,4,72.2
+1160,Vikram Kumar,Computer Science,5,57.9
+1161,Sneha Verma,Computer Science,3,94.4
+1162,Sneha Patel,Computer Science,3,70.5
+1163,Aarav Sharma,Civil,7,61.6
+1164,Riya Gupta,Computer Science,3,71.2
+1165,Siddharth Nair,Civil,2,63.0
+1166,Rohan Verma,Computer Science,2,80.0
+1167,Aditya Reddy,Computer Science,3,81.3
+1168,Karan Verma,Electronics,1,53.9
+1169,Aditya Gupta,Mechanical,5,63.4
+1170,Rohan Patel,Civil,7,42.4
+1171,Aarav Mehta,Civil,3,80.7
+1172,Ananya Nair,Computer Science,8,81.4
+1173,Harsh Nair,Electrical,7,64.1
+1174,Aarav Reddy,Electronics,8,52.9
+1175,Manish Singh,Mechanical,6,64.1
+1176,Siddharth Kumar,Electrical,8,40.5
+1177,Ananya Mehta,Electrical,4,60.6
+1178,Manish Gupta,Computer Science,4,83.4
+1179,Divya Nair,Mechanical,5,64.4
+1180,Manish Reddy,Computer Science,6,46.4
+1181,Neha Gupta,Electronics,6,84.4
+1182,Manish Sharma,Mechanical,3,62.4
+1183,Isha Sharma,Civil,1,56.4
+1184,Pooja Gupta,Civil,8,76.8
+1185,Sneha Gupta,Computer Science,8,77.8
+1186,Arjun Sharma,Mechanical,5,70.3
+1187,Meera Nair,Civil,7,62.9
+1188,Ananya Verma,Civil,6,76.2
+1189,Aarav Verma,Computer Science,5,53.1
+1190,Vikram Reddy,Mechanical,6,47.2
+1191,Aditya Joshi,Mechanical,3,73.6
+1192,Kavya Sharma,Electrical,8,85.0
+1193,Sneha Joshi,Electrical,7,81.6
+1194,Arjun Joshi,Mechanical,8,86.1
+1195,Aarav Singh,Electronics,2,71.2
+1196,Pooja Nair,Mechanical,2,70.3
+1197,Meera Singh,Computer Science,6,51.7
+1198,Riya Singh,Civil,2,55.3
+1199,Sneha Singh,Electrical,6,76.0
+1200,Kavya Reddy,Electrical,2,46.2
